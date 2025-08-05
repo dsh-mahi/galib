@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+        <!-- Only keep the floating bottom navbar, remove any duplicate top navbar -->
+    <meta name="author" content="Pixelwars" />
+    <meta name="theme-color" content="#1755cf" />
+
+    <!-- STYLES -->
+    <link rel="stylesheet" type="text/css" href="css/normalize.css" />
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+    <link rel="stylesheet" type="text/css" href="js/nprogress/nprogress.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="js/jquery.magnific-popup/magnific-popup.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="css/fonts/fontello/css/fontello.css"
+    />
+    <link rel="stylesheet" type="text/css" href="css/main.css" />
+    <link rel="stylesheet" type="text/css" href="css/768.css" />
+
+    <!-- INITIAL SCRIPTS -->
+    <script src="js/jquery.js"></script>
+    <!-- FAV and TOUCH ICONS -->
+    <link rel="shortcut icon" href="images/ico/favicon.ico" />
+    <link rel="apple-touch-icon" href="images/ico/apple-touch-icon.png" />
+
+    <!-- FONTS -->
+    <link rel="stylesheet" href="css/fonts/jost/jost.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Anton"
+      rel="stylesheet"
+    />
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+
+    <!-- InstanceParam name="OnePageLayout" type="boolean" value="true" -->
+    <!-- InstanceParam name="SoundEffects" type="boolean" value="true" -->
+    <!-- InstanceParam name="Sidebar" type="boolean" value="false" -->
+    <!-- InstanceParam name="PageDefault" type="boolean" value="false" -->
+    <!-- InstanceParam name="PageFixed" type="boolean" value="false" -->
+    <!-- InstanceParam name="PageFull" type="boolean" value="false" -->
+    <!-- InstanceParam name="PagePlain" type="boolean" value="true" -->
+    <!-- InstanceParam name="ClassicMenu" type="boolean" value="false" -->
+
+    <!-- ========== Page Title ========== -->
+    <title>Galib Abdullah</title>
+
+    <!-- ========== Start Stylesheet ========== -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="assets/css/magnific-popup.css" rel="stylesheet" />
+    <link href="assets/css/flaticon-set.css" rel="stylesheet" />
+    <link href="assets/css/swiper-bundle.min.css" rel="stylesheet" />
+    <link href="assets/css/animate.min.css" rel="stylesheet" />
+    <link href="assets/css/validnavs.css" rel="stylesheet" />
+    <link href="assets/css/helper.css" rel="stylesheet" />
+    <link href="assets/css/unit-test.css" rel="stylesheet" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <link href="assets/css/accordion-portfolio.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+    <!-- ========== End Stylesheet ========== -->
+
+    <!--[if lte IE 9]>
+      <p class="browserupgrade">
+        You are using an <strong>outdated</strong> browser. Please
+        <a href="https://browsehappy.com/">upgrade your browser</a> to improve
+        your experience and security.
+      </p>
+    <![endif]-->
+  </head>
+
+  <body class="bg-dark">
+<!-- Intro Overlay -->
+<div id="intro-overlay" style="position:fixed;z-index:2000;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#171a21,#1f2833);background-size:400% 400%;animation:bgShift 10s ease infinite;font-family:'Montserrat',sans-serif;overflow:hidden;">
+  <!-- Particles -->
+  <div id="intro-particles"></div>
+  <div class="intro" style="position:relative;text-align:center;color:#f5f5f5;z-index:1;--letters:14;">
+    <div class="title" style="font-size:3.5rem;font-weight:600;letter-spacing:0.1em;display:inline-block;overflow:hidden;text-shadow:0 0 10px rgba(255,111,97,0.7);">
+      <span style="--i:1;">G</span><span style="--i:2;">a</span><span style="--i:3;">l</span><span style="--i:4;">i</span><span style="--i:5;">b</span><span style="--i:6;">&nbsp;</span><span style="--i:7;">A</span><span style="--i:8;">b</span><span style="--i:9;">d</span><span style="--i:10;">u</span><span style="--i:11;">l</span><span style="--i:12;">l</span><span style="--i:13;">a</span><span style="--i:14;">h</span>
+    </div>
+    <div class="subtitle" style="margin-top:1rem;font-size:1.3rem;font-weight:300;color:#ff6f61;opacity:0;transform:translateY(20px);animation:fadeInUp 0.8s ease-out forwards;animation-delay:1.19s;">Bringing 2D Stories to Life</div>
+  </div>
+</div>
+<!-- End Intro Overlay -->
+<!-- Music Player -->
+  <!-- Google Fonts for Intro -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    @keyframes bgShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .intro .title span {
+      display:inline-block;opacity:0;transform:translateY(30px) scale(0.8);
+      animation:popIn 1s cubic-bezier(0.68,-0.55,0.27,1.55) forwards;
+    }
+    .intro .title span { animation-delay: calc(0.07s * var(--i)); }
+    @keyframes popIn {
+      0% { opacity:0; transform:translateY(30px) scale(0.8); }
+      60% { transform:translateY(-10px) scale(1.05); }
+      100% { opacity:1; transform:translateY(0) scale(1); }
+    }
+    @keyframes fadeInUp { to { opacity:1; transform:translateY(0); } }
+    .particle {
+      position:absolute;width:8px;height:8px;background:#ff6f61;border-radius:50%;opacity:0.7;animation:floatUp 4s ease-in infinite;
+    }
+    @keyframes floatUp {
+      0% { transform:translateY(100vh) scale(0.5); opacity:0; }
+      50% { opacity:0.8; }
+      100% { transform:translateY(-10vh) scale(1); opacity:0; }
+    }
+  </style>
+<script>
+// Check if intro should be skipped
+function shouldSkipIntro() {
+  const urlParams = new URLSearchParams(window.location.search);
+  return urlParams.get('skipIntro') === 'true';
+}
+
+// Generate particles for intro overlay
+document.addEventListener('DOMContentLoaded',function(){
+  // Skip intro if parameter is present
+  if (shouldSkipIntro()) {
+    var overlay = document.getElementById('intro-overlay');
+    if (overlay) {
+      overlay.style.display = 'none';
+    }
+    return;
+  }
+
+  var introParticles=document.getElementById('intro-particles');
+  if(introParticles){
+    for(let i=0;i<30;i++){
+      var p=document.createElement('div');
+      p.className='particle';
+      p.style.left=(Math.random()*100)+'vw';
+      p.style.animationDuration=(3+Math.random()*2)+'s';
+      var sz=(4+Math.random()*6);
+      p.style.width=p.style.height=sz+'px';
+      introParticles.appendChild(p);
+    }
+  }
+  // Fade out intro overlay after animation
+  setTimeout(function(){
+    var overlay=document.getElementById('intro-overlay');
+    if(overlay){
+      overlay.style.transition='opacity 0.7s cubic-bezier(0.4,0,0.2,1)';
+      overlay.style.opacity='0';
+      setTimeout(function(){
+        overlay.style.display='none';
+        // Show loader after intro
+        showLoader();
+      },800);
+    }
+  },4000); // Increased from 2000ms to 4000ms
+});
+
+// Loader animation function
+function showLoader() {
+  var preloader = document.getElementById('preloader');
+  if (preloader) {
+    preloader.style.display = 'flex';
+    preloader.style.opacity = '1';
+    
+    // Hide loader after 2 seconds and show main content
+    setTimeout(function() {
+      preloader.style.transition = 'opacity 0.5s ease-out';
+      preloader.style.opacity = '0';
+      setTimeout(function() {
+        preloader.style.display = 'none';
+      }, 500);
+    }, 2000);
+  }
+}
+</script>
+    <div class="music-player">
+      <div class="music-outer-circle">
+        <button id="music-toggle" class="music-toggle-btn" aria-label="Toggle music">
+          <span class="music-beat">
+            <span class="bar bar1"></span>
+            <span class="bar bar2"></span>
+            <span class="bar bar3"></span>
+            <span class="bar bar4"></span>
+          </span>
+          <i id="music-icon" class="fa fa-music" style="position: relative; z-index: 2;"></i>
+        </button>
+      </div>
+      <audio id="music-audio" src="assets/audio/nasheed.mp3" preload="auto"></audio>
+    </div>
+    <!-- Top Info Bar: Location (left) and Date/Time (right) -->
+    <div class="top-info-bar">
+      <button type="button" class="location-section expandable-info" tabindex="0" aria-label="Show location info">
+        <i class="fas fa-map-marker-alt"></i>
+        <span class="location-text">Dhaka, Bangladesh</span>
+      </button>
+      <button type="button" class="datetime-section expandable-info" id="datetime-section" tabindex="0" aria-label="Show date and time">
+        <i class="far fa-calendar-alt"></i>
+        <span id="current-date"></span>
+        <span id="current-time"></span>
+      </button>
+    </div>
+    <!-- End Top Info Bar -->
+    <!-- Floating Social Media Section -->
+    <div class="floating-social">
+      <ul class="social-list">
+        <li><a href="https://wa.me/8801886956598" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a></li>
+        <li><a href="https://www.linkedin.com/in/md-abdullah-al-galib-shaikot-a399a8268/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+        <li><a href="https://www.instagram.com/theoutsider927/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a></li>
+        <li><a href="https://www.youtube.com/@GalibAbdullah07" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a></li>
+      </ul>
+    </div>
+    <!-- End Floating Social Media Section -->
+    <div id="preloader" style="display: none; opacity: 0;">
+      <div id="avrix-preloader" class="avrix-preloader">
+        <!-- Spinner animation removed as requested -->
+        <div class="loader">
+          <div class="row">
+            <div class="col-3 loader-section section-left">
+              <div class="bg"></div>
+            </div>
+            <div class="col-3 loader-section section-left">
+              <div class="bg"></div>
+            </div>
+            <div class="col-3 loader-section section-right">
+              <div class="bg"></div>
+            </div>
+            <div class="col-3 loader-section section-right">
+              <div class="bg"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End Preloader -->
+
+    <!-- Start Accordion Portfolio 
+    ============================================= -->
+    <div class="accrdion-portfolio-area">
+      <div class="container-fluid">
+        <!-- ACCORDION ROW -->
+        <div class="row">
+          <ul class="accordion-portfolio-lists text-light" id="accordion">
+            <li style="background-image: url('assets/img/portfolio/h1.jpg')">
+              <h3>2D Animation</h3>
+              <span>01</span>
+              <div class="accordion-overlay">
+                <span>Animation</span>
+                <h2>
+                  <a href="2d.html" data-bs-target="#projectSingleModal"
+                    >Art Vectors & Illustrationst</a
+                  >
+                </h2>
+                <p>
+                  Seeing rather her you not esteem men settle genius excuse.
+                  <br />
+                  Deal say over you age from. Comparison new hormonic
+                  melancholy.
+                </p>
+                <a href="2d.html" data-bs-target="#projectSingleModal"
+                  ><i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </li>
+            <li
+              class="out"
+              style="background-image: url('assets/img/portfolio/h2.jpg')"
+            >
+              <h3>VFX</h3>
+              <span>02</span>
+              <div class="accordion-overlay">
+                <span>Branding</span>
+                <h2>
+                  <a href="vfx.html" data-bs-target="#projectSingleModal"
+                    >Downtown Austin & Studio</a
+                  >
+                </h2>
+                <p>
+                  Seeing rather her you not esteem men settle genius excuse.
+                  <br />
+                  Deal say over you age from. Comparison new hormonic
+                  melancholy.
+                </p>
+                <a href="vfx.html" data-bs-target="#projectSingleModal"
+                  ><i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </li>
+            <li style="background-image: url('assets/img/portfolio/h3.jpg')">
+              <h3>Motion Graphics</h3>
+              <span>03</span>
+              <div class="accordion-overlay">
+                <span>Photo</span>
+                <h2>
+                  <a href="motion.html" data-bs-target="#projectSingleModal"
+                    >Creative Project Ideas</a
+                  >
+                </h2>
+                <p>
+                  Seeing rather her you not esteem men settle genius excuse.
+                  <br />
+                  Deal say over you age from. Comparison new hormonic
+                  melancholy.
+                </p>
+                <a href="motion.html" data-bs-target="#projectSingleModal"
+                  ><i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </li>
+            <li style="background-image: url('assets/img/portfolio/h4.jpg')">
+              <h3>Video Editing</h3>
+              <span>04</span>
+              <div class="accordion-overlay">
+                <span>Creative</span>
+                <h2>
+                  <a href="video.html" data-bs-target="#projectSingleModal"
+                    >Digital Branding & Marketing</a
+                  >
+                </h2>
+                <p>
+                  Seeing rather her you not esteem men settle genius excuse.
+                  <br />
+                  Deal say over you age from. Comparison new hormonic
+                  melancholy.
+                </p>
+                <a href="video.html" data-bs-target="#projectSingleModal"
+                  ><i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <!-- BEGIN NEW ROW AFTER ACCORDION -->
+      </div>
+    </div>
+    <!-- End According Portfolio -->
+    <!-- .one-page-content-->
+    <div class="one-page-content">
+      <a href="/" class="close-page">
+        <span class="close-text"></span>
+      </a>
+
+      <div class="content-wrap"></div>
+    </div>
+    <!-- .one-page-content-->
+
+    <!-- page transition overlays -->
+    <div class="overlay overlay-1"></div>
+    <div class="overlay overlay-2"></div>
+    <!-- page transition overlays -->
+
+    <!-- Header 
+    ============================================= -->
+    <header>
+      <!-- Start Navigation -->
+      <nav
+        class="navbar glassmorphism-navbar floating-navbar bottom-navbar"
+        style="
+          position: fixed;
+          bottom: 32px;
+          top: auto;
+          left: 50%;
+          transform: translateX(-50%);
+          width: auto;
+          min-width: 140px;
+          z-index: 999;
+          padding: 0 10px;
+          border-radius: 18px;
+        "
+      >
+        <div
+          class="navbar-content d-flex align-items-center justify-content-center w-100"
+          style="gap: 0"
+        >
+          <!-- Logo and Nav Links in a single flex row -->
+          <ul
+            class="nav nav-links navbar-icon-links d-flex align-items-center mb-0"
+            style="gap: 0; list-style: none; padding: 0"
+          >
+            <!-- Logo removed as requested -->
+            <li class="nav-home-li" style="margin-right: 8px">
+              <a
+                href="index-2.html"
+                class="nav-link nav-home d-flex align-items-center justify-content-center"
+                style="padding: 7px 12px; min-width: 32px; justify-content: center;"
+              >
+                <i class="fa fa-home" style="font-size: 1.1em"></i>
+              </a>
+            </li>
+            <li class="nav-about-li" style="margin-right: 8px">
+              <a
+                href="about.html"
+                class="nav-link nav-about d-flex align-items-center justify-content-center"
+                style="padding: 7px 12px; min-width: 32px; justify-content: center;"
+              >
+                <i class="fa fa-user" style="font-size: 1.1em"></i>
+              </a>
+            </li>
+            <li class="nav-contact-li">
+              <a
+                href="contact.html"
+                class="nav-link nav-contact d-flex align-items-center justify-content-center"
+                style="padding: 7px 12px; min-width: 32px; justify-content: center;"
+              >
+                <i class="fa fa-quote-left" style="font-size: 1.1em"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+      <!-- End Navigation -->
+    </header>
+    <!-- End Header -->
+
+    <!-- jQuery Frameworks
+    ============================================= -->
+
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/jquery.appear.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/progress-bar.min.js"></script>
+    <script src="assets/js/circle-progress.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/magnific-popup.min.js"></script>
+    <script src="assets/js/count-to.js"></script>
+    <script src="assets/js/jquery.scrolla.min.js"></script>
+    <script src="assets/js/ScrollOnReveal.js"></script>
+    <script src="assets/js/YTPlayer.min.js"></script>
+    <script src="assets/js/validnavs.js"></script>
+    <script src="assets/js/gsap.js"></script>
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <script src="assets/js/horizontal-accordion-init.js"></script>
+    <script src="assets/js/main.js"></script>
+    <!-- SCRIPTS -->
+    <script src="js/tween-max.js"></script>
+    <script src="js/jquery-address.js"></script>
+    <script src="js/nprogress/nprogress.js"></script>
+    <script src="js/jquery-isotope.js"></script>
+    <script src="js/imagesloaded.js"></script>
+    <script src="js/jquery-fitvids.js"></script>
+    <script src="js/jquery.magnific-popup/jquery-magnific-popup.js"></script>
+    <script src="js/jquery-easing.js"></script>
+    <script src="js/jquery-validate.js"></script>
+    <script src="js/resize-sensor.js"></script>
+    <script src="js/jquery-sticky-sidebar.js"></script>
+    <script src="js/main.js"></script>
+<script>
+  // Strict navbar active state: only highlight the icon for the exact current page
+  document.addEventListener('DOMContentLoaded', function() {
+    var path = window.location.pathname.split('/').pop().toLowerCase();
+    if (path === '' || path === '/' || path === 'index-2.html') path = 'index-2.html'; // Default to home if no file
+    var navLinks = document.querySelectorAll('.navbar-icon-links .nav-link');
+    navLinks.forEach(function(link) {
+      link.classList.remove('active');
+      var href = link.getAttribute('href');
+      if (!href) return;
+      var hrefFile = href.split('/').pop().toLowerCase();
+      if (path === hrefFile) {
+        link.classList.add('active');
+      }
+    });
+  });
+</script>
+  </body>
+</html>
+
+<style>
+  .music-player {
+    position: fixed;
+    bottom: 32px;
+    right: 32px;
+    z-index: 1201;
+    display: flex;
+    align-items: center;
+    background: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+    border: none;
+    min-width: 0;
+    min-height: 0;
+    height: auto;
+    font-size: 0.85em;
+  }
+  .music-outer-circle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    position: relative;
+    transition: box-shadow 0.2s;
+  }
+  .music-outer-circle::before,
+  .music-outer-circle.playing::before {
+    display: none !important;
+  }
+  .music-toggle-btn {
+    /* ...existing code... */
+    overflow: hidden;
+  }
+  .music-toggle-btn .music-beat {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    transition: opacity 0.2s;
+  }
+  .music-toggle-btn.playing .music-beat {
+    display: flex;
+    opacity: 1;
+  }
+  #music-icon {
+    display: block;
+  }
+  .music-toggle-btn.playing #music-icon {
+    display: none;
+  }
+  .music-beat .bar {
+    width: 3px;
+    border-radius: 2px;
+    background: linear-gradient(180deg, #7be0a6 0%, #aab6ee 100%);
+    margin: 0 1px;
+    display: block;
+    height: 10px;
+    transition: height 0.2s;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: cubic-bezier(0.4,0,0.2,1);
+  }
+  .music-toggle-btn.playing .bar1 { animation-name: beatBar1; }
+  .music-toggle-btn.playing .bar2 { animation-name: beatBar2; }
+  .music-toggle-btn.playing .bar3 { animation-name: beatBar3; }
+  .music-toggle-btn.playing .bar4 { animation-name: beatBar4; }
+  @keyframes beatBar1 {
+    0%, 100% { height: 10px; }
+    40% { height: 22px; }
+    80% { height: 10px; }
+  }
+  @keyframes beatBar2 {
+    0%, 100% { height: 18px; }
+    30% { height: 10px; }
+    60% { height: 22px; }
+    80% { height: 10px; }
+  }
+  @keyframes beatBar3 {
+    0%, 100% { height: 14px; }
+    20% { height: 22px; }
+    50% { height: 10px; }
+    80% { height: 22px; }
+  }
+  @keyframes beatBar4 {
+    0%, 100% { height: 22px; }
+    40% { height: 10px; }
+    60% { height: 18px; }
+    80% { height: 10px; }
+  }
+  .music-toggle-btn {
+    background: linear-gradient(120deg, #7be0a6, #aab6ee, #7be0a6);
+    background-size: 200% 200%;
+    border: 1.5px solid rgba(255,255,255,0.13);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    outline: none;
+    padding: 0;
+    margin: 0;
+    height: 44px;
+    width: 44px;
+    border-radius: 50%;
+    box-shadow: 0 2px 12px 0 rgba(31,38,135,0.13);
+    backdrop-filter: blur(12px) saturate(180%);
+    -webkit-backdrop-filter: blur(12px) saturate(180%);
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    position: relative;
+    z-index: 2;
+    animation: none;
+  }
+  .music-toggle-btn.playing {
+    animation: music-gradient-anim 2.5s linear infinite;
+    background: linear-gradient(270deg, #7be0a6, #aab6ee, #7be0a6);
+    background-size: 400% 400%;
+  }
+  @keyframes music-gradient-anim {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  .music-toggle-btn:hover, .music-toggle-btn:focus {
+    color: #7be0a6;
+    /**background: rgba(175, 183, 255, 0.18);
+    box-shadow: 0 4px 16px 0 rgba(23,85,207,0.13);**/
+  }
+  .music-toggle-btn.playing {
+    background: rgba(123, 224, 166, 0.18);
+    box-shadow: 0 4px 16px 0 rgba(123,224,166,0.13);
+  }
+  #music-icon {
+    font-size: 1.35em;
+    color: #fff;
+    transition: color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: none;
+    animation: none;
+  }
+  .music-toggle-btn.playing #music-icon {
+    color: #fff;
+    filter: drop-shadow(0 0 6px #7be0a6);
+  }
+  /* Remove duplicate .music-toggle-btn block */
+  /* Remove music-bars animation, not needed for new design */
+  /* Remove .music-status, not needed for new design */
+  .glassmorphism-navbar {
+    background: rgba(24, 24, 24, 0.6) !important;
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    border-radius: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  }
+  .floating-navbar {
+    transition: box-shadow 0.3s, background 0.3s;
+    margin-top: 0;
+    margin-bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: auto;
+    min-width: 320px;
+    max-width: 90vw;
+    padding: 0 32px;
+    z-index: 999;
+    border-radius: 32px;
+  }
+  .bottom-navbar {
+    position: fixed !important;
+    bottom: 32px !important;
+    top: auto !important;
+    border-radius: 32px !important;
+    box-shadow: 0 4px 32px 0 rgba(31, 38, 135, 0.25);
+    background: rgba(24, 24, 24, 0.7) !important;
+    padding: 0 40px !important;
+    max-width: 600px;
+    min-width: 260px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(18px) saturate(180%);
+    -webkit-backdrop-filter: blur(18px) saturate(180%);
+  }
+  .navbar-content {
+    gap: 0 !important;
+  }
+  .navbar-icon-links {
+    gap: 18px !important;
+  }
+  .navbar-icon-links li {
+    display: flex;
+    align-items: center;
+    height: 100%;
+  }
+  .nav-logo-link {
+    background: none !important;
+    box-shadow: none !important;
+    padding: 0 18px 0 0 !important;
+    cursor: pointer;
+    border-radius: 24px;
+    min-width: 0;
+    min-height: 0;
+  }
+  .logo-text {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.04em;
+    margin-left: 0;
+  }
+  .navbar-icon-links .nav-link {
+    display: flex;
+    align-items: center;
+    color: #bfc8e6 !important;
+    font-weight: 500;
+    font-size: 1.02rem;
+    border-radius: 50%;
+    background: transparent;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s, transform 0.2s;
+    box-shadow: none;
+    border: none;
+    min-width: 44px;
+    min-height: 44px;
+    width: 44px;
+    height: 44px;
+    justify-content: center;
+    position: relative;
+    padding: 0;
+    margin: 0;
+  }
+  .navbar-icon-links .nav-home {
+    font-weight: 600;
+    font-size: 1.02rem;
+    border-radius: 12px;
+  }
+  .navbar-icon-links .nav-link .nav-label {
+    display: none;
+  }
+  .navbar-icon-links .nav-link:not(.nav-home) .nav-label {
+    display: none;
+  }
+  .navbar-icon-links .nav-link.active, .navbar-icon-links .nav-link:hover, .navbar-icon-links .nav-link:focus {
+    background: rgba(175, 183, 255, 0.22) !important;
+    color: #fff !important;
+    box-shadow: 0 2px 12px 0 rgba(23,85,207,0.10);
+    outline: none;
+    text-decoration: none;
+    border-radius: 50%;
+    transform: scale(1.22);
+    transition: transform 0.18s cubic-bezier(0.4,0,0.2,1), background 0.2s, color 0.2s, box-shadow 0.2s;
+    z-index: 2;
+  }
+  }
+  .navbar-icon-links .nav-link.active {
+    background: rgba(175, 183, 255, 0.32) !important;
+    color: #fff !important;
+    box-shadow: 0 2px 12px 0 rgba(23,85,207,0.13);
+    z-index: 2;
+  }
+  .navbar-icon-links .nav-link:active {
+    background: rgba(175, 183, 255, 0.38) !important;
+    color: #fff !important;
+  }
+  .navbar-icon-links .nav-link i {
+    font-size: 1.25em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .navbar-icon-links .nav-link.nav-home.active {
+    box-shadow: 0 4px 24px 0 rgba(23,85,207,0.13);
+    background: rgba(175, 183, 255, 0.32) !important;
+    color: #fff !important;
+    z-index: 2;
+  }
+  .navbar-icon-links .nav-link.nav-home.active .nav-label {
+    color: #fff !important;
+  }
+  .navbar-icon-links .nav-link:not(.active):hover, .navbar-icon-links .nav-link:not(.active):focus {
+    background: rgba(175, 183, 255, 0.18) !important;
+    color: #fff !important;
+  }
+  /* Top Info Bar Styles */
+  .top-info-bar {
+    position: fixed;
+    top: 24px;
+    left: 0;
+    width: 100vw;
+    z-index: 1200;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    pointer-events: none;
+  }
+  .top-info-bar .location-section,
+  .top-info-bar .datetime-section {
+    display: flex;
+    align-items: center;
+    background: rgba(24, 24, 24, 0.55);
+    backdrop-filter: blur(10px) saturate(180%);
+    -webkit-backdrop-filter: blur(10px) saturate(180%);
+    border-radius: 12px;
+    box-shadow: 0 1px 8px 0 rgba(31, 38, 135, 0.10);
+    padding: 4px 12px 4px 10px;
+    margin: -8px 18px;
+    font-size: 0.97em;
+    color: #bfc8e6;
+    border: 1px solid rgba(255,255,255,0.08);
+    pointer-events: auto;
+    min-width: 80px;
+    min-height: 28px;
+    gap: 6px;
+  }
+  .top-info-bar .location-section {
+    justify-content: flex-start;
+    margin-left: 32px;
+  }
+  .top-info-bar .datetime-section {
+    justify-content: flex-end;
+    margin-right: 32px;
+  }
+  .top-info-bar i {
+    color: #aab6ee;
+    font-size: 1em;
+    margin-right: 4px;
+  }
+  .top-info-bar .location-text {
+    font-weight: 500;
+    color: #fff;
+    letter-spacing: 0.01em;
+    font-size: 0.97em;
+  }
+  .top-info-bar #current-date,
+  .top-info-bar #current-time {
+    color: #fff;
+    font-weight: 500;
+    margin-left: 2px;
+    letter-spacing: 0.01em;
+    font-size: 0.97em;
+  }
+/* ...existing code... */
+
+</style>
+<!-- ...existing code... -->
+<script>
+  // Music Player Functionality
+  const musicAudio = document.getElementById('music-audio');
+  const musicToggle = document.getElementById('music-toggle');
+  const musicIcon = document.getElementById('music-icon');
+  let isMusicOn = false;
+  if (musicToggle && musicAudio && musicIcon) {
+    const musicOuterCircle = document.querySelector('.music-outer-circle');
+    function setMusicState(isOn) {
+      isMusicOn = isOn;
+      if (isOn) {
+        musicToggle.classList.add('playing');
+        if (musicOuterCircle) musicOuterCircle.classList.add('playing');
+        musicIcon.setAttribute('title', 'Music On');
+        musicAudio.muted = false;
+        if (musicAudio.paused) {
+          musicAudio.play();
+        }
+      } else {
+        musicToggle.classList.remove('playing');
+        if (musicOuterCircle) musicOuterCircle.classList.remove('playing');
+        musicIcon.setAttribute('title', 'Music Off');
+        musicAudio.muted = true;
+        musicAudio.pause();
+      }
+    }
+    musicToggle.addEventListener('click', function() {
+      setMusicState(!isMusicOn);
+    });
+    musicAudio.addEventListener('ended', function() {
+      setMusicState(false);
+    });
+    // If user pauses or plays from elsewhere, reflect state
+    musicAudio.addEventListener('pause', function() {
+      if (!musicAudio.muted) setMusicState(false);
+    });
+    musicAudio.addEventListener('play', function() {
+      if (!musicAudio.muted) setMusicState(true);
+    });
+    setMusicState(false);
+  }
+  // Date and Time Updater
+  function updateDateTime() {
+    const now = new Date();
+    const dateOptions = { year: 'numeric', month: 'short', day: 'numeric' };
+    const timeOptions = { hour: '2-digit', minute: '2-digit', second: '2-digit' };
+    document.getElementById('current-date').textContent = now.toLocaleDateString(undefined, dateOptions);
+    document.getElementById('current-time').textContent = now.toLocaleTimeString(undefined, timeOptions);
+  }
+  setInterval(updateDateTime, 1000);
+  window.addEventListener('DOMContentLoaded', updateDateTime);
+</script>
+<style>
+  .floating-social {
+    position: fixed;
+    top: 50%;
+    right: 32px;
+    transform: translateY(-50%);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(24, 24, 24, 0.6);
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    border-radius: 100px;
+    box-shadow: 0 4px 24px 0 rgba(31, 38, 135, 0.18);
+    padding: 16px 10px;
+    border: 1px solid rgba(255,255,255,0.13);
+  }
+  .floating-social .social-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .floating-social .social-list li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .floating-social .social-list a {
+    color: #bfc8e6;
+    background: transparent;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35em;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s, transform 0.18s cubic-bezier(0.4,0,0.2,1);
+    box-shadow: none;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    position: relative;
+    z-index: 1;
+  }
+  .floating-social .social-list a:hover, .floating-social .social-list a:focus {
+    background: rgba(175, 183, 255, 0.22);
+    color: #fff;
+    box-shadow: 0 2px 12px 0 rgba(23,85,207,0.10);
+    transform: scale(1.22);
+    z-index: 2;
+  }
+</style>
