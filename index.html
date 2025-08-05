@@ -383,7 +383,7 @@ function showLoader() {
             <!-- Logo removed as requested -->
             <li class="nav-home-li" style="margin-right: 8px">
               <a
-                href="index-2.html"
+                href="index.html"
                 class="nav-link nav-home d-flex align-items-center justify-content-center"
                 style="padding: 7px 12px; min-width: 32px; justify-content: center;"
               >
@@ -453,7 +453,7 @@ function showLoader() {
   // Strict navbar active state: only highlight the icon for the exact current page
   document.addEventListener('DOMContentLoaded', function() {
     var path = window.location.pathname.split('/').pop().toLowerCase();
-    if (path === '' || path === '/' || path === 'index-2.html') path = 'index-2.html'; // Default to home if no file
+    if (path === '' || path === '/' || path === 'index.html') path = 'index.html'; // Default to home if no file
     var navLinks = document.querySelectorAll('.navbar-icon-links .nav-link');
     navLinks.forEach(function(link) {
       link.classList.remove('active');
